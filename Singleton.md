@@ -1,7 +1,8 @@
 # Singleton
 
 ## C'est quoi ?
-Singleton est un modèle de conception qui garantit qu'une classe ne possède qu'une seule instance et fournit un point d'accès global à cette instance.
+Singleton est un modèle de conception (design patterns) qui garantit que la classe ne possède qu'une seule instance et fournit un point d'accès unique à cette instance.
+Il aide à gérer la création des instances de classes.
 ### Objectif
 - Assurer l'unicité d'une instance dans le contexte de l'application.
 - Contrôler l'accès global à une ressource partagée.
@@ -11,6 +12,8 @@ Singleton est un modèle de conception qui garantit qu'une classe ne possède qu
 - Méthode d'accès : Fournit un moyen contrôlé d'accéder à l'instance.
 
 ## Comment ça marche ?
+
+### Vidéo :
 
 ## Exemple d'intégration en JAVA
 
@@ -32,8 +35,8 @@ public class Singleton {
 }
 ```
 
-### Vidéo :
-
+## Diagramme de classe 
+![Image diagramme de classe de la classe singleton](https://fr.wikipedia.org/wiki/Singleton_(patron_de_conception)#/media/Fichier:Singleton_UML_class_diagram.svg)
 ## Quel son les avantages/inconvénients ?
 
 ## En conclusion

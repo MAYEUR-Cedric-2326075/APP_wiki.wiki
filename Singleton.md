@@ -36,7 +36,7 @@ public class Singleton {
 ```
 
 ## Diagramme de classe 
-![Image diagramme de classe de la classe singleton](https://fr.wikipedia.org/wiki/Singleton_(patron_de_conception)#/media/Fichier:Singleton_UML_class_diagram.svg)
+![Image diagramme de classe de la classe singleton](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Singleton_UML_class_diagram.svg/375px-Singleton_UML_class_diagram.svg.png)
 ## Quel son les avantages/inconvénients ?
 
 ## En conclusion

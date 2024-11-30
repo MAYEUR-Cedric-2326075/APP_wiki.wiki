@@ -105,6 +105,7 @@ public class Cancan implements ComportementCancan {
 ![image](https://github.com/user-attachments/assets/de801844-be2a-4aed-b562-6905f5ab8a8e)
 ## Avantages/Inconvénients
 ### Avantages
+- flexibilité ;
 ### Inconvénients
 - Multiplication des classes : chaque stratégie nécessite une classe dédiée, ce qui peut faire augmenter la complexité ;
 - Dépendance externe : le changement dynamique de stratégie peut nécessiter un gestionnaire externe.

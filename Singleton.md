@@ -15,7 +15,8 @@ Il aide à gérer la création des instances de classes en assurant de crée une
 - Connexions à une base de données.
 - Gestionnaire de logs.
 ### Vidéo :
-[Singleton en PHP](https://www.youtube.com/watch?v=b3J0-gSWrw0){:target="_blank" }
+<a href="https://www.youtube.com/watch?v=b3J0-gSWrw0" target="_blank" rel="noopener noreferrer">Singleton en PHP</a>
+[Singleton en PHP](https://www.youtube.com/watch?v=b3J0-gSWrw0)
 []()
 
 ## Exemple d'intégration en JAVA

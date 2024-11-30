@@ -5,7 +5,7 @@ Singleton est un modèle de conception (design patterns) qui fait partie des pat
 - Contrôler l'accès global à une ressource partagée.
 
 ## Fonctionnement
-Il aide à gérer la création des instances de classes en assurant de crée une seul instance de classe en programme orientée objet.
+Il aide à gérer la création des instances de classes en assurant de créer une seule instance de classe en programme orientée objet.
 ### Caractéristiques principales
 - Le constructeur privé empêche l'instanciation directe depuis l'extérieur de la classe
 - Renvoi toujours la même instance
@@ -45,15 +45,18 @@ public class Singleton {
 
 ## Avantages / Inconvénients
 ### Avantages
-- L'objet de singleton est crée uniquement lors de son première appel
-- Création de classe contrôlé
+- L'objet de singleton est créé uniquement lors de son première appel
+- Création de classe contrôlée
 - Eviter de créer plusieurs instances d'une classe est trop coûteux en ressources
 ### Inconvénients
-- Si plusieurs threads tentent d’accéder en même temps à une instance non initialisé de singleton, cela peut créer plusieurs fois la même instance ce qui est contraire au principe de singleton : cela peut être éviter en s’assurant que la fonction getInstance ne peut être exécutée que par un seul processus à la foi.
-- Les tests unitaires deviennent plus complexes, car il est difficile de simuler ou de réinitialiser l’état d’un Singleton. Les tests peuvent dépendre de l’état partagé, ce qui peut mener à des tests non déterministes et difficiles à déboguer.
+- Si plusieurs threads tentent d’accéder en même temps à une instance non initialisé de singleton, cela peut créer plusieurs fois la même instance ce qui est contraire au principe de singleton : cela peut être évité en s’assurant que la fonction getInstance ne peut être exécutée que par un seul processus à la fois
+- Les tests unitaires deviennent plus complexes, car il est difficile de simuler ou de réinitialiser l’état d’un Singleton
 
 ## En conclusion
-
+Le modèle de conception singleton est utile pour vérifier et empêcher la création de nombreuses instance si cela n'est pas nécessaire, néanmoins, il possède des limites :
+- Dans les environnements multi-thread, une mauvaise implémentation peut causer des problèmes de synchronisation.
+- Peut compromettre la testabilité du code en introduisant une dépendance globale.
+- Un usage excessif peut violer les principes de responsabilité unique.
 
 ## Sources
 - https://fr.wikipedia.org/wiki/Singleton_(patron_de_conception)
@@ -62,4 +65,3 @@ public class Singleton {
 - https://refactoring.guru/fr/design-patterns/sing
 - https://medium.com/@faroukymedia/les-limites-du-pattern-singleton-pourquoi-%C3%A9viter-cette-approche-de-conception-cf12fee9b6c6
 
-//Structure : Titre/intro, Description, explication du fonctionnement, exemple/code, limite/Avantages et inconvénients, conclusion, sources

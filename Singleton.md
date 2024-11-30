@@ -11,7 +11,7 @@ Il aide à gérer la création des instances de classes en assurant de créer un
 - Renvoi toujours la même instance
 - La méthode d'accès fournit un moyen contrôlé d'accéder à l'instance
 
-###Cas d'utilisation :
+### Cas d'utilisation :
 - Gestion de configurations globales
 - Connexions à une base de données
 - Gestionnaire de logs

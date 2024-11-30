@@ -1,5 +1,3 @@
-# Singleton
-
 ## C'est quoi ?
 Singleton est un modèle de conception (design patterns) qui garantit que la classe ne possède qu'une seule instance et fournit un point d'accès unique à cette instance.
 Il aide à gérer la création des instances de classes.

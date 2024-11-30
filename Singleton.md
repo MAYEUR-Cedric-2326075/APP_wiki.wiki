@@ -45,18 +45,21 @@ public class Singleton {
 
 ## Avantages / Inconvénients
 ### Avantages
-- écrit rapidement et facilement
-- création de classe contrôlé
-- éviter de créer plusieurs instances d'une classe est trop coûteux en ressources
+- L'objet de singleton est crée uniquement lors de son première appel
+- Création de classe contrôlé
+- Eviter de créer plusieurs instances d'une classe est trop coûteux en ressources
 ### Inconvénients
-- si plusieurs threads tentent d’accéder en même temps à une instance non initialisé de singleton, cela peut créer plusieurs fois la même instance ce qui est contraire au principe de singleton
+- Si plusieurs threads tentent d’accéder en même temps à une instance non initialisé de singleton, cela peut créer plusieurs fois la même instance ce qui est contraire au principe de singleton : cela peut être éviter en s’assurant que la fonction getInstance ne peut être exécutée que par un seul processus à la foi.
+- Les tests unitaires deviennent plus complexes, car il est difficile de simuler ou de réinitialiser l’état d’un Singleton. Les tests peuvent dépendre de l’état partagé, ce qui peut mener à des tests non déterministes et difficiles à déboguer.
 
 ## En conclusion
 
 
 ## Sources
 - https://fr.wikipedia.org/wiki/Singleton_(patron_de_conception)
+- http://perso-laris.univ-angers.fr/~delanoue/polytech/design_pattern/support/bates_design-patterns-tete-la-premiere.pdf
 - https://www.ionos.fr/digitalguide/sites-internet/developpement-web/quest-ce-que-le-singleton-pattern/
 - https://refactoring.guru/fr/design-patterns/sing
+- https://medium.com/@faroukymedia/les-limites-du-pattern-singleton-pourquoi-%C3%A9viter-cette-approche-de-conception-cf12fee9b6c6
 
 //Structure : Titre/intro, Description, explication du fonctionnement, exemple/code, limite/Avantages et inconvénients, conclusion, sources

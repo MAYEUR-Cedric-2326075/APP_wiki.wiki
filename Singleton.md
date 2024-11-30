@@ -53,8 +53,10 @@ public class Singleton {
 
 ## En conclusion
 
+
 ## Sources
 - https://fr.wikipedia.org/wiki/Singleton_(patron_de_conception)
 - https://www.ionos.fr/digitalguide/sites-internet/developpement-web/quest-ce-que-le-singleton-pattern/
+- https://refactoring.guru/fr/design-patterns/sing
 
 //Structure : Titre/intro, Description, explication du fonctionnement, exemple/code, limite/Avantages et inconvénients, conclusion, sources

@@ -15,7 +15,7 @@ Il aide à gérer la création des instances de classes en assurant de crée une
 - Connexions à une base de données.
 - Gestionnaire de logs.
 ### Vidéo :
-[Singleton en PHP](youtube.com/watch?v=b3J0-gSWrw0)
+[Singleton en PHP](https://www.youtube.com/watch?v=b3J0-gSWrw0)
 []()
 
 ## Exemple d'intégration en JAVA
@@ -46,5 +46,6 @@ public class Singleton {
 ## En conclusion
 
 ## Sources
-//desscription Singleton
+- https://fr.wikipedia.org/wiki/Singleton_(patron_de_conception)
+
 //Structure : Titre/intro, Description, explication du fonctionnement, exemple/code, limite/Avantages et inconvénients, conclusion, sources

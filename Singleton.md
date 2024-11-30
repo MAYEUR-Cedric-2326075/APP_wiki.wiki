@@ -5,7 +5,7 @@ Singleton est un modèle de conception (design patterns) qui fait partie des pat
 - Contrôler l'accès global à une ressource partagée.
 
 ## Fonctionnement
-Il aide à gérer la création des instances de classes en assurant de crée une seul instance de classe.
+Il aide à gérer la création des instances de classes en assurant de crée une seul instance de classe en programme orientée objet.
 ### Caractéristiques principales
 - Le constructeur privé empêche l'instanciation directe depuis l'extérieur de la classe
 - Renvoi toujours la même instance

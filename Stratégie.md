@@ -111,5 +111,5 @@ public class Cancan implements ComportementCancan {
 - Dépendance externe : le changement dynamique de stratégie peut nécessiter un gestionnaire externe.
 ## Conclusion
 ## Sources : 
-https://fr.wikipedia.org/wiki/Stratégie_(patron_de_conception)
-https://refactoring.guru/fr/design-patterns/strategy
+- https://fr.wikipedia.org/wiki/Stratégie_(patron_de_conception)
+- https://refactoring.guru/fr/design-patterns/strategy

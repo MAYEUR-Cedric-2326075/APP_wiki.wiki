@@ -13,7 +13,9 @@ Singleton est un modèle de conception qui garantit qu'une classe ne possède qu
 ## Comment ça marche ?
 
 ## Exemple d'intégration en JAVA
-,,,public class Singleton {
+
+,,,
+public class Singleton {
     // Instance unique
     private static Singleton instance;
 
@@ -27,7 +29,9 @@ Singleton est un modèle de conception qui garantit qu'une classe ne possède qu
         }
         return instance;
     }
-},,,
+}
+,,,
+
 ### Vidéo :
 
 ## Quel son les avantages/inconvénients ?

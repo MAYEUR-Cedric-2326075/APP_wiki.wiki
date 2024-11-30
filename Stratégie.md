@@ -1,5 +1,3 @@
-// description Stratégie
-//Structure : Titre/intro, Description, explication du fonctionnement, exemple/code, limite/Avantages et inconvénients, conclusion, sources
 ## Définition
 Stratégie est un modèle de conception (design pattern) comportemental. Son but est de permettre à une même méthode d'adopter un comportement différent d'une classe à l'autre au travers d'interfaces. Pour que le comportement puisse changer, il faut qu'il dépende d'un contexte.
 

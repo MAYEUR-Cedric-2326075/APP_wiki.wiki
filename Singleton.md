@@ -1,6 +1,5 @@
-## C'est quoi ?
+## Définition
 Singleton est un modèle de conception (design patterns) qui garantit que la classe ne possède qu'une seule instance et fournit un point d'accès unique à cette instance.
-Il aide à gérer la création des instances de classes.
 ### Objectif
 - Assurer l'unicité d'une instance dans le contexte de l'application.
 - Contrôler l'accès global à une ressource partagée.
@@ -10,8 +9,14 @@ Il aide à gérer la création des instances de classes.
 - Méthode d'accès : Fournit un moyen contrôlé d'accéder à l'instance.
 
 ## Comment ça marche ?
-
+Il aide à gérer la création des instances de classes en assurant de crée une seul instance de classe.
+###Cas d'utilisation :
+- Gestion de configurations globales.
+- Connexions à une base de données.
+- Gestionnaire de logs.
 ### Vidéo :
+[Singleton en PHP](youtube.com/watch?v=b3J0-gSWrw0)
+[]()
 
 ## Exemple d'intégration en JAVA
 

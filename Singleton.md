@@ -1,5 +1,5 @@
 ## Définition
-Singleton est un modèle de conception (design patterns) qui garantit que la classe ne possède qu'une seule instance et fournit un point d'accès unique à cette instance.
+Singleton est un modèle de conception (design patterns) qui fait partie des patrons de création, il garantit que la classe ne possède qu'une seule instance et fournit un point d'accès unique à cette instance.
 ### Objectif
 - Assurer l'unicité d'une instance dans le contexte de l'application.
 - Contrôler l'accès global à une ressource partagée.

@@ -20,15 +20,16 @@ Il aide à gérer la création des instances de classes.
 ```java
 public class Singleton {
     // Instance unique
-    private static Singleton instance;
+    private static Singleton singleton;
 
-    // Constructeur privé
+    // Constructeur privé pour controler la création d'instance
     private Singleton() {}
 
     // Méthode pour accéder à l'instance unique
     public static Singleton getInstance() {
-        if (instance == null) {
-            instance = new Singleton();
+        //si l'instance n'existe pas alors en crée une sinon retourner celle qui existe déjà
+        if (singleton == null) {
+            singleton = new Singleton();
         }
         return instance;
     }

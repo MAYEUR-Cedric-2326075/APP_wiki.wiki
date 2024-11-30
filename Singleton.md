@@ -41,8 +41,7 @@ public class Singleton {
 ```
 
 ## Diagramme de classe 
-![Image diagramme de classe de la classe singleton](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Singleton_UML_class_diagram.svg/375px-Singleton_UML_class_diagram.svg.png)
-
+![Image diagramme de classe de la classe singleton][image](https://github.com/user-attachments/assets/0094fe2c-757c-4963-945a-29c227f63598)
 ## Avantages / Inconvénients
 ### Avantages
 - L'objet de singleton est créé uniquement lors de son première appel

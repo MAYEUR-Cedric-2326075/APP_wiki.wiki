@@ -9,7 +9,6 @@ Stratégie est un modèle de conception (design pattern) comportemental. Son but
 ## Fonctionnement
 Il aide à la gestion d'interfaces de sorte à rendre le code flexible et évolutif.
 ### Caractéristiques principales
-- le contexte est une instance d'une classe principale ;
 - la classe principale a plusieurs classes filles ;
 - le résultat obtenu varie très légèrement d'une classe à l'autre.
 ### Cas d'utilisation

@@ -111,6 +111,8 @@ public class Cancan implements ComportementCancan {
 - Multiplication des classes : chaque stratégie nécessite une classe dédiée, ce qui peut faire augmenter la complexité ;
 - Dépendance externe : le changement dynamique de stratégie peut nécessiter un gestionnaire externe.
 ## Conclusion
+Le modèle Stratégie incarne une approche modulaire et extensible pour gérer des algorithmes ou des comportements interchangeables. Bien qu’il puisse introduire une complexité initiale, ses avantages en termes de maintenabilité et d'évolutivité en font un choix idéal dans des projets de grande envergure ou à long terme. Pour tirer le meilleur parti de ce modèle, il est essentiel de bien identifier les cas où des comportements variables sont nécessaires.
+
 ## Sources : 
 - https://fr.wikipedia.org/wiki/Stratégie_(patron_de_conception)
 - https://refactoring.guru/fr/design-patterns/strategy
